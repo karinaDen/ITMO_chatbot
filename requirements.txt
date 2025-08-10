@@ -1,0 +1,8 @@
+aiogram
+beautifulsoup4
+requests
+sentence-transformers
+numpy
+streamlit
+selenium
+PyMuPDF
